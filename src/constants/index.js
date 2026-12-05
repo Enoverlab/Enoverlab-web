@@ -131,7 +131,7 @@ export const SuccessData = [
   {
     avatar: avatar3,
     name: "Sandra Tabansi",
-    role: "Ceo Fruittylife",
+    role: "Product Manager",
     notes:
       "Enoverlab  is a an awesome group of productmanagers who  are  striving to give out their best in their careers",
     flag: can,
@@ -139,23 +139,23 @@ export const SuccessData = [
   {
     avatar: avatar4,
     name: "Samuel Adekoya",
-    role: "Bank Manager",
+    role: "Product Manager",
     notes:
       "The product management course at Enoverlab is very detailed and each class was an   interesting experience for me. Coming from a field that is not tech related. I was able to easily understand the role of a product manager.",
-    flag: us,
+    flag: uk,
   },
   {
     avatar: avatar5,
     name: "Joy Alem",
-    role: "Student",
+    role: "Product Manager",
     notes:
       "I like how structured and practical the classes have been.I have been able to get grounded knowledge on product management",
     flag: ng,
   },
   {
     avatar: avatar6,
-    name: "Tommy Rowland",
-    role: "Pilot",
+    name: "Adeola Thompson",
+    role: "Product Manager",
     notes:
       "“Looking to get the best value for your money then Enoverlab is the best place to begin, dontoverthink it just got for it",
     flag: uk,
@@ -200,14 +200,14 @@ export const associateProgram = [
 ];
 
 export const executiveProgram = [
-  "One-on-one coaching ONLINE for 4 weeks",
+  "One-on-one coaching ONLINE for 8 weeks",
   "Flexible class time schedule",
   "Close support and guidance till you land a Product Manager role",
   "Access to international job platforms",
   "International certification accredited by the American Council of Training and Development (ACTD)",
   "Lifetime access to Product management resources",
   "You get The Blood Money in Tech ebook for FREE",
-  "Personal recommendation from our CEO for job offers and VISA application ",
+  "Personal recommendation from our CEO for job offers",
 ];
 export const businessProgram = [
   "Product Thinking",

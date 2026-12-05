@@ -1,140 +1,172 @@
-import { Flex } from '../HomeComponents/ProductSection'
-import { H2, H4, P } from '../../Utils/styled/Typograpyhy'
-import { SecondaryButtonA } from '../../Utils/styled/Buttons'
-import { Link } from 'react-router-dom'
-import {  executiveProgram} from '../../constants'
-import weeks4 from "../../assets/icon/weeks4.svg"
-import styled from 'styled-components';
-import check from "../../assets/icon/check.svg"
+import { Flex } from "../HomeComponents/ProductSection";
+import { H2, H4, P } from "../../Utils/styled/Typograpyhy";
+import { SecondaryButtonA } from "../../Utils/styled/Buttons";
+import { Link } from "react-router-dom";
+import { executiveProgram } from "../../constants";
+import weeks8 from "../../assets/icon/weeks8.png";
+import styled from "styled-components";
+import check from "../../assets/icon/check.svg";
 
 const ProgramDetails = () => {
   return (
     <StyledProgramDetail>
-    <Flex mdgap="5.9rem" display="block" mdalign="stretch" >
-              <div className="program">
-                <div className="heading" id="hybrid">
-                  <H4 mdfs="2.38vw" fw="700">
-                  Executive Coaching
-                  </H4>
-                  <img src={weeks4} alt="10 days" />
+      <Flex mdgap="5.9rem" display="block" mdalign="stretch">
+        <div className="program">
+          <div className="heading" id="hybrid">
+            <H4 mdfs="2.38vw" fw="700">
+              Executive Coaching
+            </H4>
+            <img src={weeks8} alt="40 days" />
+          </div>
+          <div className="cover2">
+            <main>
+              <div className="item">
+                <div className="item1">
+                  <div>
+                    <H4
+                      mdfs="1.058vw"
+                      mb="1rem"
+                      fs="3.2vw"
+                      color="var(--Body-Text)"
+                    >
+                      Training day
+                    </H4>
+                    <H2
+                      mdfs="1.587vw"
+                      fs="3.9vw"
+                      fw="600"
+                      color="var(--Body-Text)"
+                    >
+                      Flexible
+                    </H2>
+                  </div>
+                  <div>
+                    <H4
+                      mdfs="1.058vw"
+                      mb="1rem"
+                      fs="3.2vw"
+                      color="var(--Body-Text)"
+                    >
+                      Class Times
+                    </H4>
+                    <H2
+                      mdfs="1.58vw"
+                      fs="3.9vw"
+                      fw="600"
+                      color="var(--Body-Text)"
+                    >
+                      Flexible
+                    </H2>
+                  </div>
                 </div>
-                <div className="cover2">
-                  <main>
-                    <div className="item">
-                      <div className='item1'>
-                       <div >
-                       <H4 mdfs="1.058vw" mb="1rem" fs="3.2vw" color="var(--Body-Text)">
-                          Training day
-                        </H4>
-                        <H2
-                          mdfs="1.587vw"
-                          fs="3.9vw"
-                          fw="600"
-                          color="var(--Body-Text)"
-                        >
-                          Flexible
-                        </H2>
-                       </div>
-                       <div>
-                       <H4 mdfs="1.058vw" mb="1rem" fs="3.2vw" color="var(--Body-Text)">
-                          Class Times
-                        </H4>
-                        <H2
-                          mdfs="1.58vw"
-                          fs="3.9vw"
-                          fw="600"
-                          color="var(--Body-Text)"
-                        >
-                          Flexible
-                        </H2>
-                       </div>
-                      </div>
-                      <div className="item2">
-                        <div>
-                        <H4 mdfs="1.058vw" mb="1rem" fs="3.2vw" color="var(--Body-Text)">
-                          Location
-                        </H4>
-                        <H2
-                          mdfs="1.587vw"
-                          fs="3.9vw"
-                          fw="600"
-                          color="var(--Body-Text)"
-                        >
-                          Online (Google Meet)
-                        </H2>
-                        </div>
-                      </div>
-                      <div className='item3'>
-                        <div>
-                        <H4 mdfs="1.058vw" mb="1rem" fs="3.2vw" color="var(--Body-Text)">
-                          Duration
-                        </H4>
-                        <H2
-                          mdfs="1.587vw"
-                          fs="3.9vw"
-                          fw="600"
-                          mb="1rem"
-                          color="var(--Body-Text)"
-                        >
-                          4 weeks
-                        </H2>
-                        </div>
-                        <div>
-                        <H4 mdfs="1.058vw" mb="1rem" fs="3.2vw" color="var(--Body-Text)">
-                          TUITION FEES
-                        </H4>
-                        <H2
-                          mdfs="2.38vw"
-                          fs="3.9vw"
-                          fw="600"
-                          color="var(--Body-Text)"
-                        >
-                          ₦ 800,000
-                        </H2>
-                      </div>
-                      </div>
-                    </div>
-                  </main>
-                  <div className="cta">
-                    <SecondaryButtonA Text="Enroll Now" to='https://paystack.shop/pay/-hl1a72e6u'/>
-                    <Link to="/ProgramSyllabus.pdf" target="_blank" download='ProgramSyllabus.pdf' className="syll">
-                      Download Syllabus
-                    </Link>
+                <div className="item2">
+                  <div>
+                    <H4
+                      mdfs="1.058vw"
+                      mb="1rem"
+                      fs="3.2vw"
+                      color="var(--Body-Text)"
+                    >
+                      Location
+                    </H4>
+                    <H2
+                      mdfs="1.587vw"
+                      fs="3.9vw"
+                      fw="600"
+                      color="var(--Body-Text)"
+                    >
+                      Online (Google Meet)
+                    </H2>
+                  </div>
+                </div>
+                <div className="item3">
+                  <div>
+                    <H4
+                      mdfs="1.058vw"
+                      mb="1rem"
+                      fs="3.2vw"
+                      color="var(--Body-Text)"
+                    >
+                      Duration
+                    </H4>
+                    <H2
+                      mdfs="1.587vw"
+                      fs="3.9vw"
+                      fw="600"
+                      mb="1rem"
+                      color="var(--Body-Text)"
+                    >
+                      8 weeks
+                    </H2>
+                  </div>
+                  <div>
+                    <H4
+                      mdfs="1.058vw"
+                      mb="1rem"
+                      fs="3.2vw"
+                      color="var(--Body-Text)"
+                    >
+                      TUITION FEES
+                    </H4>
+                    <H2
+                      mdfs="2.38vw"
+                      fs="3.9vw"
+                      fw="600"
+                      color="var(--Body-Text)"
+                    >
+                      ₦ 600,000
+                    </H2>
                   </div>
                 </div>
               </div>
-              <div className="breakdown">
-                <H4
-                  mdfs="1.58vw"
-                  fw="700"
-                  pt="25px"
-                  pb="25px"
-                  mdpb="28px"
-                  color="var(--Body-Text)"
-                >
-                  Here are the benefits
-                </H4>
-                <div className="list">
-                  {executiveProgram.map((pg) => (
-                    <Flex gap="10px">
-                      <img src={check} alt="checkMark" />
-                      <P fs="3.9vw" mdfs="1.23vw" color="var(--Body-Text)">
-                        {pg}
-                      </P>
-                    </Flex>
-                  ))}
-                </div>
-              </div>
-            </Flex>
-      
+            </main>
+            <div className="cta">
+              <SecondaryButtonA
+                Text="Enroll Now"
+                to="https://paystack.shop/pay/-hl1a72e6u"
+              />
+              <Link
+                to="/ProgramSyllabus.pdf"
+                target="_blank"
+                download="ProgramSyllabus.pdf"
+                className="syll"
+              >
+                Download Syllabus
+              </Link>
+            </div>
+          </div>
+        </div>
+        <div className="breakdown">
+          <H4
+            mdfs="1.58vw"
+            fw="700"
+            pt="25px"
+            pb="25px"
+            mdpb="28px"
+            color="var(--Body-Text)"
+          >
+            Here are the benefits
+          </H4>
+          <div className="list">
+            {executiveProgram.map((pg) => (
+              <Flex gap="10px">
+                <img src={check} alt="checkMark" />
+                <P fs="3.9vw" mdfs="1.23vw" color="var(--Body-Text)">
+                  {pg}
+                </P>
+              </Flex>
+            ))}
+          </div>
+        </div>
+      </Flex>
     </StyledProgramDetail>
-  )
-}
+  );
+};
 
-export default ProgramDetails
+export default ProgramDetails;
 
 const StyledProgramDetail = styled.div`
-    padding: 33px 20px 3.2rem 15px;
+  padding: 33px 20px 3.2rem 15px;
   .program {
     position: relative;
     margin-right: 1.5rem;
@@ -152,19 +184,21 @@ const StyledProgramDetail = styled.div`
     display: flex;
     align-items: center;
   }
-  .cover2{
+  .cover2 {
     background: rgba(186, 234, 250, 0.4);
     padding: 3.4rem 1.5rem 1rem 0;
     padding-left: 3.5rem;
   }
-  .item{
+  .item {
     display: flex;
     flex-direction: column;
     gap: 34px;
   }
-  .item1,.item2, .item3 {
+  .item1,
+  .item2,
+  .item3 {
     display: grid;
-    grid-template-columns: 1fr .5fr;
+    grid-template-columns: 1fr 0.5fr;
   }
   .list {
     display: flex;
@@ -178,20 +212,19 @@ const StyledProgramDetail = styled.div`
     align-items: center;
     justify-content: space-between;
     .syll {
-        color: #175afe;
-        font-size: 12px;
-      }
-
+      color: #175afe;
+      font-size: 12px;
+    }
   }
-  .contain{
-      border-bottom: 4px solid rgba(0, 70, 255, 0.44);
-      margin-bottom:4rem;
+  .contain {
+    border-bottom: 4px solid rgba(0, 70, 255, 0.44);
+    margin-bottom: 4rem;
+  }
+  @media (min-width: 700px) {
+    .cta {
+      padding-right: 7rem;
     }
-    @media (min-width: 700px) {
-      .cta {
-        padding-right: 7rem;
-      }
-    }
+  }
   @media (min-width: 1024px) {
     padding: 6.8rem 0;
     .program {
@@ -203,7 +236,7 @@ const StyledProgramDetail = styled.div`
         right: -13px;
       }
     }
-    .breakdown{
+    .breakdown {
       width: calc(100vw - 62.79vw);
     }
     .heading {
@@ -213,9 +246,9 @@ const StyledProgramDetail = styled.div`
       align-items: center;
       gap: 14.48vw;
     }
-    .item{
-    gap: 65px;
-  }
+    .item {
+      gap: 65px;
+    }
     .list {
       display: flex;
       flex-direction: column;
@@ -235,6 +268,5 @@ const StyledProgramDetail = styled.div`
         font-size: 20px;
       }
     }
-
   }
-`
+`;
