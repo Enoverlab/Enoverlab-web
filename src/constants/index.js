@@ -2,7 +2,6 @@ import sp1 from "../assets/icon/sp1.png";
 import ng from "../assets/icon/NG.png";
 import gh from "../assets/icon/gh.png";
 import uk from "../assets/icon/uk.png";
-import us from "../assets/icon/am.png";
 import can from "../assets/icon//can.png";
 import sp2 from "../assets/icon/sp2.png";
 import ad1 from "../assets/icon/ad1.png";
