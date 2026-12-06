@@ -114,7 +114,15 @@ const ProgramDetails = () => {
                       fw="600"
                       color="var(--Body-Text)"
                     >
-                      ₦ 600,000
+                      $595
+                    </H2>
+                    <H2
+                      mdfs="2.38vw"
+                      fs="3.9vw"
+                      fw="600"
+                      color="var(--Body-Text)"
+                    >
+                      (₦800,000)
                     </H2>
                   </div>
                 </div>

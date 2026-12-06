@@ -12,6 +12,7 @@ import { useState, useEffect } from "react";
 import LoadingScreen2 from "../Components/LoadingScreen2";
 import Testimonials from "../Components/Pricing/Testi";
 import Companies from "../Components/Pricing/Companies";
+import PopupNotif from "../Components/popup-notif/PopupNotif";
 
 const Executive = () => {
   const [loading, setLoading] = useState(true);
@@ -25,6 +26,24 @@ const Executive = () => {
   }, []);
   return (
     <div>
+      <PopupNotif
+        delay={10000}
+        title="IMPORTANT NOTICE!!!"
+        discountAmount="₦600,000"
+        message="Executive Coaching tuition has been slashed from ₦800,000 to ₦600,000. Enroll now to lock in the discount."
+        ctas={[
+          {
+            text: "Enroll Now",
+            to: "https://paystack.shop/pay/-hl1a72e6u",
+            variant: "primary",
+          },
+          {
+            text: "View Tuition Details",
+            to: "/executive#hybrid",
+            variant: "secondary",
+          },
+        ]}
+      />
       {loading ? (
         <LoadingScreen2 />
       ) : (
